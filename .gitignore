@@ -1,0 +1,30 @@
+# Node dependencies
+node_modules
+
+# Build outputs
+dist
+build
+
+# Local env files
+.env
+.env.*
+!.env.example   # keep example env files
+
+# Logs
+*.log
+logs
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE/project files
+.vscode/
+.idea/
+*.iml
+
+# Deployment folders
+.netlify
+.vercel
+.render
